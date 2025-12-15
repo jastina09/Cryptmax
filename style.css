@@ -1,0 +1,226 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  width: 95%;
+  margin: 0 auto;
+}
+
+#Markeplace {
+  background: #f6f7f8;
+  width: 100%;
+  height: 900px;
+}
+.text {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px;
+  h1 {
+    font-weight: 700;
+    font-size: 40px;
+  }
+  h5 {
+    font-weight: 700;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    padding: 10px 20px;
+  }
+}
+
+.Cryptmax {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+  a {
+    background: blue;
+    color: white;
+    font-size: 25px;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  h4 {
+    font-weight: 700;
+    font-size: 25px;
+  }
+}
+
+.all-texts {
+  width: 900px;
+  height: 200px;
+  background: white;
+  padding: 90px;
+  margin: 90px 0;
+  margin-left: 100px;
+}
+.title {
+  display: flex;
+  align-items: center;
+  gap: 100px;
+  color: #888888;
+}
+.curcles {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+.curcle1 {
+  background: blue;
+  border-radius: 15px;
+  border: none;
+}
+
+.theme {
+  margin: 30px 50px;
+  h1 {
+    font-weight: 700;
+    font-size: 40px;
+  }
+}
+
+.category {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 20px 50px;
+}
+.categories {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  .item {
+    background: #3772ff;
+    color: white;
+    border: none;
+  }
+  h5 {
+    font-weight: 500;
+    font-size: 14px;
+    border: 1px solid #cccccc;
+    padding: 5px;
+    border-radius: 5px;
+    color: #cccccc;
+  }
+}
+
+.btns {
+  display: flex;
+  gap: 20px;
+  button {
+    font-weight: 700;
+    font-size: 16px;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+  }
+  .btn1 {
+    background: #3772ff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .btn2 {
+    background: #9757d7;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+}
+
+.artworks {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  flex-wrap: wrap;
+  margin-left: 50px;
+  margin-bottom: 50px;
+}
+
+.name {
+  display: flex;
+  align-items: center;
+  gap: 55px;
+  margin-top: 10px;
+  h5 {
+    font-weight: 500;
+    font-size: 16px;
+  }
+  button {
+    font-weight: 700;
+    font-size: 11px;
+    background: white;
+    color: #45b26b;
+    border: 1px solid #45b26b;
+    padding: 5px;
+    border-radius: 5px;
+  }
+}
+.sub {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+  h6 {
+    font-weight: 400;
+    font-size: 13px;
+    color: #666666;
+  }
+}
+
+.bit {
+  display: flex;
+  align-items: center;
+  gap: 90px;
+  h6 {
+    font-weight: 400;
+    font-size: 11px;
+    color: #666666;
+    span {
+      color: black;
+    }
+  }
+  button {
+    font-weight: 500;
+    font-size: 11px;
+    color: #3772ff;
+    background: #3772ff33;
+    border: none;
+    padding: 5px;
+    border-radius: 2px;
+  }
+}
+
+.artwork {
+  .b1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 16px;
+    padding: 10px;
+    color: white;
+    background: #3772FF;
+    border: none;
+    border-radius: 5px;
+    margin-left: 600px;
+    margin-bottom: 50px;
+  }
+}
